@@ -2,8 +2,8 @@ $ErrorActionPreference = 'Stop'
 
 $packageName = 'rustnet'
 $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url64 = 'https://github.com/domcyrus/rustnet/releases/download/v1.6.0/rustnet-v1.6.0-x86_64-pc-windows-msvc.zip'
-$checksum64 = '8a980df50472f00c69550dcfe53d46bfbbde81cc98d86680efe542c845578719'
+$url64 = 'https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-x86_64-pc-windows-msvc.zip'
+$checksum64 = '33f1814964e5f281608a9b012ac5695dfe27bce4a52e462fb1679ac8149fdd5d'
 $checksumType64 = 'sha256'
 
 # Check if Npcap is installed by looking for wpcap.dll
