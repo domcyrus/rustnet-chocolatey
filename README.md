@@ -8,13 +8,13 @@ This repository contains the Chocolatey package for [RustNet](https://github.com
 
 ## Installation
 
-### Step 1: Install Npcap Runtime (Required)
+### Step 1: Install Npcap Runtime (Required for Live Capture)
 
-Before installing RustNet, you must install Npcap Runtime for packet capture:
+Npcap Runtime must be installed separately for live packet capture:
 
 1. Download the Npcap installer (e.g., `npcap-1.84.exe`) from https://npcap.com/dist/
 2. Run the installer
-3. **Important**: Select **"WinPcap API compatible mode"** during installation
+3. Complete the installation with the default settings. WinPcap API-compatible mode is no longer required since RustNet v1.7.0.
 
 **Note**: Download the Npcap runtime installer, NOT the SDK. The SDK is only needed for building software.
 
@@ -85,7 +85,7 @@ If you encounter errors about lock file access or "access denied to lib-bad" dur
 ## Requirements
 
 - Windows 10/11
-- Npcap installed in WinPcap API compatible mode
+- Npcap installed separately for packet capture (default settings are supported)
 - Administrator privileges (depending on Npcap configuration)
 
 ## Package Structure

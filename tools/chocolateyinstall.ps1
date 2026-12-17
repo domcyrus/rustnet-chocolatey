@@ -21,7 +21,7 @@ if (-not $npcapInstalled) {
     Write-Host "WARNING: Npcap is not detected on this system." -ForegroundColor Yellow
     Write-Host "RustNet requires Npcap for packet capture." -ForegroundColor Yellow
     Write-Host "Download from: https://npcap.com/dist/" -ForegroundColor Cyan
-    Write-Host "IMPORTANT: Select 'WinPcap API-compatible Mode' during installation." -ForegroundColor Cyan
+    Write-Host "Complete the Npcap installation with the default settings." -ForegroundColor Cyan
     Write-Host ""
 }
 
@@ -69,7 +69,7 @@ Write-Host "RustNet has been installed successfully!" -ForegroundColor Green
 Write-Host ""
 Write-Host "IMPORTANT: Npcap Runtime is required for packet capture." -ForegroundColor Yellow
 Write-Host "Download the Npcap installer (e.g., npcap-1.84.exe) from https://npcap.com/dist/" -ForegroundColor Cyan
-Write-Host "During installation, select 'WinPcap API compatible mode'" -ForegroundColor Cyan
+Write-Host "Complete the Npcap installation with the default settings." -ForegroundColor Cyan
 Write-Host ""
 Write-Host "After installing Npcap, run 'rustnet' from the command line." -ForegroundColor Green
 Write-Host ""
