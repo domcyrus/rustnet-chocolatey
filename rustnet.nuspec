@@ -28,11 +28,11 @@ RustNet is a Terminal User Interface (TUI) application for real-time network mon
 
 ## Requirements
 - Windows 10/11
-- Administrator privileges for packet capture
-- Npcap (must be installed separately from https://npcap.com)
+- Administrator privileges if required by the Npcap configuration; recommended for ETW process attribution
+- Npcap (must be installed separately from https://npcap.com; default installation settings are supported)
 
 ## Usage
-After installation, run `rustnet` from the command line with administrator privileges to start monitoring network traffic.
+After installing Npcap, run `rustnet` from the command line to start monitoring network traffic. Administrator privileges may be needed depending on your Npcap configuration.
     </description>
     <releaseNotes>https://github.com/domcyrus/rustnet/releases</releaseNotes>
   </metadata>
